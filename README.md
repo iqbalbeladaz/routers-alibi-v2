@@ -1,8 +1,8 @@
 # The Router's Alibi
 
 [![make.fun](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![Rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/iqbalbeladaz/routers-alibi/rank.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/iqbalbeladaz/routers-alibi/reward.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![Rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/iqbalbeladaz/routers-alibi-v2/rank.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/iqbalbeladaz/routers-alibi-v2/reward.svg)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
 
 One funny line, 140 characters or fewer, spoken in the voice of a WiFi router
 explaining why it dropped the connection at exactly the wrong moment — part
